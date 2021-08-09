@@ -8,7 +8,8 @@ remark が `v14`から`ESMのみ`に・・
 * [remark](https://www.npmjs.com/package/remark)
 * remark-html
 
-
 【対処方法】  
 バージョン指定でインストール (v13)  
-※公式のテンプレートは、v12だが・・npm 脆弱性がでたので v13でインストール
+
+【備考】
+公式のテンプレートは、v12だが・・npmパッケージの脆弱性がでたので v13でインストール
