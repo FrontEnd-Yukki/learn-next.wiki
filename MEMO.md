@@ -1,6 +1,6 @@
 ##  学習中にこまったこと
 
-### ESMで書かれたライブラリをNextで使うと[ERR_REQUIRE_ESM]で落ちる
+### ESMで書かれたライブラリを使うと[ERR_REQUIRE_ESM]でNextが落ちる
 
 remark が `v14`から`ESMのみ`に・・
 
